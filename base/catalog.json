@@ -1,0 +1,6340 @@
+{
+  "schema_version": 1,
+  "notice": "1,050 catalogue entries. All entries have runnable read-only adapters. Some roadmap IDs share reusable public-data endpoints; see adapter_basis in results.",
+  "categories": {
+    "github": {
+      "name": "GitHub OSINT",
+      "slots": 310
+    },
+    "domains": {
+      "name": "Domain & DNS Intelligence",
+      "slots": 140
+    },
+    "web": {
+      "name": "Website & HTTP Intelligence",
+      "slots": 138
+    },
+    "certificates": {
+      "name": "TLS & Certificate Transparency",
+      "slots": 107
+    },
+    "network": {
+      "name": "Network Metadata",
+      "slots": 85
+    },
+    "code": {
+      "name": "Public Code Search",
+      "slots": 80
+    },
+    "cloud": {
+      "name": "Cloud & Public Asset Metadata",
+      "slots": 105
+    },
+    "documents": {
+      "name": "Public Document Metadata",
+      "slots": 85
+    }
+  },
+  "tools": [
+    {
+      "id": "github-org",
+      "category": "github",
+      "description": "Public GitHub organization profile and repository metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-records",
+      "category": "domains",
+      "description": "Resolve public DNS A/AAAA addresses",
+      "status": "implemented"
+    },
+    {
+      "id": "http-headers",
+      "category": "web",
+      "description": "Read HTTP response headers from a supplied website",
+      "status": "implemented"
+    },
+    {
+      "id": "domain-rdap",
+      "category": "domains",
+      "description": "Retrieve public domain registration events and nameserver metadata.",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-over-https",
+      "category": "domains",
+      "description": "Query public A, AAAA, MX, NS, TXT and CAA DNS records.",
+      "status": "implemented"
+    },
+    {
+      "id": "robots-txt",
+      "category": "web",
+      "description": "Retrieve a website public robots.txt policy file.",
+      "status": "implemented"
+    },
+    {
+      "id": "security-txt",
+      "category": "web",
+      "description": "Find and retrieve a website public security.txt contact policy.",
+      "status": "implemented"
+    },
+    {
+      "id": "sitemap",
+      "category": "web",
+      "description": "Read public sitemap.xml URLs or sitemap-index metadata.",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-certificate",
+      "category": "certificates",
+      "description": "Inspect the public TLS certificate presented by a hostname.",
+      "status": "implemented"
+    },
+    {
+      "id": "github-org-repositories",
+      "category": "github",
+      "description": "List public organization repositories",
+      "status": "implemented"
+    },
+    {
+      "id": "github-org-events",
+      "category": "github",
+      "description": "Read public organization event metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-org-public-members-count",
+      "category": "github",
+      "description": "Read public organization member-count metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-org-webhooks-count",
+      "category": "github",
+      "description": "Read public organization webhook metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-org-projects",
+      "category": "github",
+      "description": "List public organization projects",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-metadata",
+      "category": "github",
+      "description": "Read public repository metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-languages",
+      "category": "github",
+      "description": "Read public repository language statistics",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-topics",
+      "category": "github",
+      "description": "Read public repository topics",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-readme",
+      "category": "github",
+      "description": "Read public README metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-license",
+      "category": "github",
+      "description": "Read public repository license metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-releases",
+      "category": "github",
+      "description": "List public releases metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-tags",
+      "category": "github",
+      "description": "List public tags metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-branches",
+      "category": "github",
+      "description": "List public branch names and protection flags",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-milestones",
+      "category": "github",
+      "description": "List public milestone metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-issues-summary",
+      "category": "github",
+      "description": "Summarize public issue and pull-request metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-pulls-summary",
+      "category": "github",
+      "description": "Summarize public pull-request metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-discussions",
+      "category": "github",
+      "description": "Read public discussion metadata when enabled",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-actions-workflows",
+      "category": "github",
+      "description": "List public workflow file metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-deployments",
+      "category": "github",
+      "description": "Read public deployment metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-environments",
+      "category": "github",
+      "description": "Read public environment names and protection metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-pages",
+      "category": "github",
+      "description": "Read public GitHub Pages configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-contents-root",
+      "category": "github",
+      "description": "List public repository root entries",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-contents-github",
+      "category": "github",
+      "description": "List public .github configuration entries",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-community-profile",
+      "category": "github",
+      "description": "Read public community profile metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-stats-commit-activity",
+      "category": "github",
+      "description": "Read aggregate weekly commit activity",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-stats-code-frequency",
+      "category": "github",
+      "description": "Read aggregate code frequency statistics",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-stats-participation",
+      "category": "github",
+      "description": "Read aggregate participation statistics",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-stats-punch-card",
+      "category": "github",
+      "description": "Read aggregate repository activity histogram",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-compare",
+      "category": "github",
+      "description": "Compare two public repository refs (target owner/repo@base@head)",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-archive-status",
+      "category": "github",
+      "description": "Read public archive and maintenance status",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-forks",
+      "category": "github",
+      "description": "List public fork repository metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-contents-license",
+      "category": "github",
+      "description": "Read public license file metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-mx",
+      "category": "domains",
+      "description": "Resolve MX records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-ns",
+      "category": "domains",
+      "description": "Resolve NS records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt",
+      "category": "domains",
+      "description": "Resolve TXT records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-caa",
+      "category": "domains",
+      "description": "Resolve CAA records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-cname",
+      "category": "domains",
+      "description": "Resolve CNAME records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-soa",
+      "category": "domains",
+      "description": "Resolve SOA records",
+      "status": "implemented"
+    },
+    {
+      "id": "web-homepage-title",
+      "category": "web",
+      "description": "Extract public homepage title",
+      "status": "implemented"
+    },
+    {
+      "id": "web-meta-description",
+      "category": "web",
+      "description": "Extract public meta description",
+      "status": "implemented"
+    },
+    {
+      "id": "web-canonical-url",
+      "category": "web",
+      "description": "Read public canonical URL",
+      "status": "implemented"
+    },
+    {
+      "id": "web-language",
+      "category": "web",
+      "description": "Read declared HTML language",
+      "status": "implemented"
+    },
+    {
+      "id": "web-link-summary",
+      "category": "web",
+      "description": "Summarize public same-site links",
+      "status": "implemented"
+    },
+    {
+      "id": "web-redirect-chain",
+      "category": "web",
+      "description": "Read normal website redirect destination",
+      "status": "implemented"
+    },
+    {
+      "id": "web-status",
+      "category": "web",
+      "description": "Read public HTTP status and content type",
+      "status": "implemented"
+    },
+    {
+      "id": "web-compression",
+      "category": "web",
+      "description": "Inspect public HTTP compression support",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cache-headers",
+      "category": "web",
+      "description": "Inspect public cache-related headers",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cors-headers",
+      "category": "web",
+      "description": "Read public CORS response headers",
+      "status": "implemented"
+    },
+    {
+      "id": "web-hsts",
+      "category": "web",
+      "description": "Inspect HTTP Strict Transport Security header",
+      "status": "implemented"
+    },
+    {
+      "id": "web-csp",
+      "category": "web",
+      "description": "Inspect Content-Security-Policy header",
+      "status": "implemented"
+    },
+    {
+      "id": "web-referrer-policy",
+      "category": "web",
+      "description": "Inspect Referrer-Policy header",
+      "status": "implemented"
+    },
+    {
+      "id": "web-permissions-policy",
+      "category": "web",
+      "description": "Inspect Permissions-Policy header",
+      "status": "implemented"
+    },
+    {
+      "id": "web-x-frame-options",
+      "category": "web",
+      "description": "Inspect X-Frame-Options header",
+      "status": "implemented"
+    },
+    {
+      "id": "web-x-content-type-options",
+      "category": "web",
+      "description": "Inspect X-Content-Type-Options header",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cookie-flags",
+      "category": "web",
+      "description": "Summarize cookie security attributes without values",
+      "status": "implemented"
+    },
+    {
+      "id": "web-well-known-change-password",
+      "category": "web",
+      "description": "Check public change-password well-known route",
+      "status": "implemented"
+    },
+    {
+      "id": "web-well-known-host-meta",
+      "category": "web",
+      "description": "Read public host-meta document",
+      "status": "implemented"
+    },
+    {
+      "id": "web-well-known-webfinger",
+      "category": "web",
+      "description": "Check public WebFinger endpoint availability",
+      "status": "implemented"
+    },
+    {
+      "id": "web-feed-discovery",
+      "category": "web",
+      "description": "Discover public RSS/Atom feed links",
+      "status": "implemented"
+    },
+    {
+      "id": "web-manifest",
+      "category": "web",
+      "description": "Read public web app manifest metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "web-favicon",
+      "category": "web",
+      "description": "Check public favicon metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "web-opengraph",
+      "category": "web",
+      "description": "Extract public Open Graph metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "web-twitter-cards",
+      "category": "web",
+      "description": "Extract public social-card metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "web-sitemap-index",
+      "category": "web",
+      "description": "Inspect sitemap index metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "ip-rdap",
+      "category": "network",
+      "description": "Read public IP registration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "ip-geolocation-coarse",
+      "category": "network",
+      "description": "Read coarse public IP geolocation metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "ip-asn",
+      "category": "network",
+      "description": "Read public ASN and network owner metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "ip-reverse-dns",
+      "category": "network",
+      "description": "Read public reverse-DNS names",
+      "status": "implemented"
+    },
+    {
+      "id": "ip-prefix-info",
+      "category": "network",
+      "description": "Read public network prefix metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "ip-country-code",
+      "category": "network",
+      "description": "Read public IP country-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "ip-timezone",
+      "category": "network",
+      "description": "Read public IP timezone metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-protocol-info",
+      "category": "certificates",
+      "description": "Read negotiated TLS protocol metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-cipher-info",
+      "category": "certificates",
+      "description": "Read negotiated TLS cipher metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-san-list",
+      "category": "certificates",
+      "description": "Read certificate subject alternative names",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-issuer",
+      "category": "certificates",
+      "description": "Read public TLS certificate issuer",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-validity",
+      "category": "certificates",
+      "description": "Read public TLS certificate validity dates",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-subject",
+      "category": "certificates",
+      "description": "Read public TLS certificate subject",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-expiry-days",
+      "category": "certificates",
+      "description": "Calculate days until public TLS certificate expiry",
+      "status": "implemented"
+    },
+    {
+      "id": "cloudflare-trace",
+      "category": "cloud",
+      "description": "Read public Cloudflare edge metadata when available",
+      "status": "implemented"
+    },
+    {
+      "id": "security-contact",
+      "category": "cloud",
+      "description": "Extract public security contact URL",
+      "status": "implemented"
+    },
+    {
+      "id": "well-known-openid-config",
+      "category": "cloud",
+      "description": "Read public OpenID configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "well-known-assetlinks",
+      "category": "cloud",
+      "description": "Read public Android asset links metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "well-known-apple-app-site-association",
+      "category": "cloud",
+      "description": "Read public Apple app-site association metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "well-known-dnt",
+      "category": "cloud",
+      "description": "Check public tracking-preference resource",
+      "status": "implemented"
+    },
+    {
+      "id": "well-known-mta-sts",
+      "category": "cloud",
+      "description": "Read public MTA-STS policy metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "well-known-dmarc",
+      "category": "cloud",
+      "description": "Read public DMARC DNS policy",
+      "status": "implemented"
+    },
+    {
+      "id": "well-known-spf",
+      "category": "cloud",
+      "description": "Read public SPF DNS policy",
+      "status": "implemented"
+    },
+    {
+      "id": "well-known-bimi",
+      "category": "cloud",
+      "description": "Read public BIMI DNS metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "document-robots-policy",
+      "category": "documents",
+      "description": "Summarize public robots.txt directives",
+      "status": "implemented"
+    },
+    {
+      "id": "document-security-policy",
+      "category": "documents",
+      "description": "Summarize public security.txt fields",
+      "status": "implemented"
+    },
+    {
+      "id": "document-sitemap-locations",
+      "category": "documents",
+      "description": "List public sitemap locations",
+      "status": "implemented"
+    },
+    {
+      "id": "org-profile-fields",
+      "category": "github",
+      "description": "organization profile field comparison",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-visibility",
+      "category": "github",
+      "description": "public repository visibility inventory",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-activity",
+      "category": "github",
+      "description": "public repository activity summary",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-age",
+      "category": "github",
+      "description": "repository creation and update age summary",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-size",
+      "category": "github",
+      "description": "repository size metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-default-branches",
+      "category": "github",
+      "description": "default branch inventory",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-archived",
+      "category": "github",
+      "description": "archived repository inventory",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-disabled",
+      "category": "github",
+      "description": "disabled repository metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-forks",
+      "category": "github",
+      "description": "fork count summary",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-stars",
+      "category": "github",
+      "description": "star count summary",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-watchers",
+      "category": "github",
+      "description": "watcher count summary",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-open-issues",
+      "category": "github",
+      "description": "open issue count summary",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-license-mix",
+      "category": "github",
+      "description": "license distribution",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-language-mix",
+      "category": "github",
+      "description": "language distribution",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-topic-mix",
+      "category": "github",
+      "description": "topic distribution",
+      "status": "implemented"
+    },
+    {
+      "id": "org-public-events",
+      "category": "github",
+      "description": "public organization event summary",
+      "status": "implemented"
+    },
+    {
+      "id": "org-public-projects",
+      "category": "github",
+      "description": "public project metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "org-public-packages",
+      "category": "github",
+      "description": "public package metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "org-public-gists-count",
+      "category": "github",
+      "description": "public gist count where available",
+      "status": "implemented"
+    },
+    {
+      "id": "org-public-repository-rules",
+      "category": "github",
+      "description": "public repository rules metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-metadata",
+      "category": "github",
+      "description": "repository metadata snapshot",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-readme-metadata",
+      "category": "github",
+      "description": "README metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-license-metadata",
+      "category": "github",
+      "description": "license metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-topics",
+      "category": "github",
+      "description": "topic metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-languages",
+      "category": "github",
+      "description": "language metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contributors-summary",
+      "category": "github",
+      "description": "aggregate public contributor count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-commits-summary",
+      "category": "github",
+      "description": "aggregate commit metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-commit-activity",
+      "category": "github",
+      "description": "weekly commit activity",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-commit-frequency",
+      "category": "github",
+      "description": "commit frequency summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-release-summary",
+      "category": "github",
+      "description": "release metadata summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-tag-summary",
+      "category": "github",
+      "description": "tag metadata summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-branch-summary",
+      "category": "github",
+      "description": "branch metadata summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-issue-summary",
+      "category": "github",
+      "description": "issue state summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pull-summary",
+      "category": "github",
+      "description": "pull request state summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-milestone-summary",
+      "category": "github",
+      "description": "milestone metadata summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-workflow-summary",
+      "category": "github",
+      "description": "Actions workflow metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-workflow-runs-summary",
+      "category": "github",
+      "description": "public workflow run status summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-deployment-summary",
+      "category": "github",
+      "description": "deployment metadata summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-environment-summary",
+      "category": "github",
+      "description": "environment metadata summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pages-summary",
+      "category": "github",
+      "description": "GitHub Pages metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-security-advisories-summary",
+      "category": "github",
+      "description": "published security advisory metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-dependabot-alerts-summary",
+      "category": "github",
+      "description": "publicly available dependency alert summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-code-of-conduct",
+      "category": "github",
+      "description": "code of conduct file presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contributing-guide",
+      "category": "github",
+      "description": "contributing guide presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-support-guide",
+      "category": "github",
+      "description": "support guide presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-funding-config",
+      "category": "github",
+      "description": "funding configuration presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-issue-template-list",
+      "category": "github",
+      "description": "issue template file inventory",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pull-template",
+      "category": "github",
+      "description": "pull request template presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-editorconfig",
+      "category": "github",
+      "description": "EditorConfig presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-git-attributes",
+      "category": "github",
+      "description": "gitattributes presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-gitignore",
+      "category": "github",
+      "description": "gitignore presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-license-file-path",
+      "category": "github",
+      "description": "license file path metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-readme-file-path",
+      "category": "github",
+      "description": "README path metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-default-branch-protection",
+      "category": "github",
+      "description": "public branch protection metadata when available",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-community-profile",
+      "category": "github",
+      "description": "community profile health metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-compare-summary",
+      "category": "github",
+      "description": "public branch comparison summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-fork-network-summary",
+      "category": "github",
+      "description": "aggregate fork network metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-archive-download-metadata",
+      "category": "github",
+      "description": "source archive metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contents-root-list",
+      "category": "github",
+      "description": "root directory names only",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contents-docs-list",
+      "category": "github",
+      "description": "documentation directory names only",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contents-config-list",
+      "category": "github",
+      "description": "public configuration filenames only",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-citation-file",
+      "category": "github",
+      "description": "CITATION file presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-security-md",
+      "category": "github",
+      "description": "SECURITY file presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-funding-yml",
+      "category": "github",
+      "description": "FUNDING file presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-codeowners-presence",
+      "category": "github",
+      "description": "CODEOWNERS file presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-dependabot-config",
+      "category": "github",
+      "description": "Dependabot config presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-renovate-config",
+      "category": "github",
+      "description": "Renovate config presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-devcontainer-config",
+      "category": "github",
+      "description": "devcontainer config presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-codespaces-config",
+      "category": "github",
+      "description": "Codespaces config presence",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pages-build-type",
+      "category": "github",
+      "description": "Pages build metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-template-status",
+      "category": "github",
+      "description": "template repository flag",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-visibility-status",
+      "category": "github",
+      "description": "public visibility metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-created-date",
+      "category": "github",
+      "description": "repository creation timestamp",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-updated-date",
+      "category": "github",
+      "description": "repository update timestamp",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pushed-date",
+      "category": "github",
+      "description": "last push timestamp",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-size-metadata",
+      "category": "github",
+      "description": "repository size metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-default-branch",
+      "category": "github",
+      "description": "default branch metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-open-issues-count",
+      "category": "github",
+      "description": "open issue count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-fork-count",
+      "category": "github",
+      "description": "fork count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-star-count",
+      "category": "github",
+      "description": "star count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-watcher-count",
+      "category": "github",
+      "description": "watcher count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-network-count",
+      "category": "github",
+      "description": "network count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-license-spdx",
+      "category": "github",
+      "description": "SPDX license identifier",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-language-primary",
+      "category": "github",
+      "description": "primary language metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-topics-list",
+      "category": "github",
+      "description": "repository topics list",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-release-latest",
+      "category": "github",
+      "description": "latest public release metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-tag-latest",
+      "category": "github",
+      "description": "latest public tag metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-branch-names",
+      "category": "github",
+      "description": "public branch names",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-milestone-counts",
+      "category": "github",
+      "description": "milestone counts",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-discussion-categories",
+      "category": "github",
+      "description": "public discussion category metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-action-workflow-files",
+      "category": "github",
+      "description": "workflow filenames only",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-public-pages-url",
+      "category": "github",
+      "description": "public Pages URL metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-archive-state",
+      "category": "github",
+      "description": "archived state flag",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-fork-state",
+      "category": "github",
+      "description": "fork state flag",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-issue-feature-state",
+      "category": "github",
+      "description": "issues feature flag",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-wiki-feature-state",
+      "category": "github",
+      "description": "wiki feature flag",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-discussion-feature-state",
+      "category": "github",
+      "description": "discussions feature flag",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-projects-feature-state",
+      "category": "github",
+      "description": "projects feature flag",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-security-feature-state",
+      "category": "github",
+      "description": "security feature flag",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-squash-merge-setting",
+      "category": "github",
+      "description": "merge method setting metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-merge-commit-setting",
+      "category": "github",
+      "description": "merge method setting metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-rebase-merge-setting",
+      "category": "github",
+      "description": "merge method setting metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-delete-branch-setting",
+      "category": "github",
+      "description": "branch cleanup setting metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-allow-forking-setting",
+      "category": "github",
+      "description": "fork setting metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-web-commit-signoff-setting",
+      "category": "github",
+      "description": "commit signoff setting metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-license-file-metadata",
+      "category": "github",
+      "description": "license file metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-readme-size-metadata",
+      "category": "github",
+      "description": "README size metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-source-languages",
+      "category": "github",
+      "description": "language byte-count summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-release-prerelease-count",
+      "category": "github",
+      "description": "prerelease count summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-release-draft-count",
+      "category": "github",
+      "description": "draft release count summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-tag-count",
+      "category": "github",
+      "description": "tag count summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-branch-count",
+      "category": "github",
+      "description": "branch count summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-milestone-open-count",
+      "category": "github",
+      "description": "open milestone count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-milestone-closed-count",
+      "category": "github",
+      "description": "closed milestone count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-issue-labels-summary",
+      "category": "github",
+      "description": "issue label metadata summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pull-labels-summary",
+      "category": "github",
+      "description": "pull request label metadata summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-issue-types-summary",
+      "category": "github",
+      "description": "public issue type summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pull-review-summary",
+      "category": "github",
+      "description": "aggregate review status summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-workflow-state-summary",
+      "category": "github",
+      "description": "workflow enabled state summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-workflow-file-paths",
+      "category": "github",
+      "description": "workflow file path inventory",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-release-assets-summary",
+      "category": "github",
+      "description": "release asset metadata summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-latest-commit-summary",
+      "category": "github",
+      "description": "latest commit metadata with identities omitted",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-commit-calendar-summary",
+      "category": "github",
+      "description": "aggregate commit calendar metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contributor-activity-summary",
+      "category": "github",
+      "description": "aggregate contributor activity without profiles",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-branch-divergence-summary",
+      "category": "github",
+      "description": "branch divergence metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-compare-commit-count",
+      "category": "github",
+      "description": "compare commit count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-compare-file-count",
+      "category": "github",
+      "description": "compare changed file count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-compare-status",
+      "category": "github",
+      "description": "compare status metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repository-links",
+      "category": "github",
+      "description": "repository related links",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-homepage-url",
+      "category": "github",
+      "description": "homepage URL metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-mirror-status",
+      "category": "github",
+      "description": "mirror metadata flag",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-parent-repository",
+      "category": "github",
+      "description": "parent repository metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-source-repository",
+      "category": "github",
+      "description": "source repository metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-fork-parent-summary",
+      "category": "github",
+      "description": "fork parent metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-organization-owner-flag",
+      "category": "github",
+      "description": "organization ownership flag",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-license-url",
+      "category": "github",
+      "description": "license URL metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-api-endpoints-summary",
+      "category": "github",
+      "description": "public API link metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-archive-url-templates",
+      "category": "github",
+      "description": "source archive URL templates",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-download-count-metadata",
+      "category": "github",
+      "description": "download metadata when exposed",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repository-template-flag",
+      "category": "github",
+      "description": "template flag metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-branch-commit-summary",
+      "category": "github",
+      "description": "branch head commit metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-public-issue-counts",
+      "category": "github",
+      "description": "public issue counts by state",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-public-pull-counts",
+      "category": "github",
+      "description": "public pull request counts by state",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-public-release-counts",
+      "category": "github",
+      "description": "public release counts by type",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-public-topic-counts",
+      "category": "github",
+      "description": "public topic count",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-readme-rendered-metadata",
+      "category": "github",
+      "description": "README render metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repo-health-community",
+      "category": "github",
+      "description": "community health file summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repo-health-maintenance",
+      "category": "github",
+      "description": "maintenance signal summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repo-health-documentation",
+      "category": "github",
+      "description": "documentation signal summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repo-health-release",
+      "category": "github",
+      "description": "release cadence summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repo-health-ci",
+      "category": "github",
+      "description": "CI configuration presence summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repo-health-license",
+      "category": "github",
+      "description": "license presence summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repo-health-contributing",
+      "category": "github",
+      "description": "contribution guidance summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repo-health-security",
+      "category": "github",
+      "description": "security policy presence summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repo-health-funding",
+      "category": "github",
+      "description": "funding file presence summary",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-repo-health-template",
+      "category": "github",
+      "description": "issue and PR template summary",
+      "status": "implemented"
+    },
+    {
+      "id": "org-profile-fields-summary-01",
+      "category": "github",
+      "description": "organization profile field comparison (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-visibility-summary-01",
+      "category": "github",
+      "description": "public repository visibility inventory (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-activity-summary-01",
+      "category": "github",
+      "description": "public repository activity summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-age-summary-01",
+      "category": "github",
+      "description": "repository creation and update age summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-size-summary-01",
+      "category": "github",
+      "description": "repository size metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-default-branches-summary-01",
+      "category": "github",
+      "description": "default branch inventory (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-archived-summary-01",
+      "category": "github",
+      "description": "archived repository inventory (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-disabled-summary-01",
+      "category": "github",
+      "description": "disabled repository metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-forks-summary-01",
+      "category": "github",
+      "description": "fork count summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-stars-summary-01",
+      "category": "github",
+      "description": "star count summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-watchers-summary-01",
+      "category": "github",
+      "description": "watcher count summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-open-issues-summary-01",
+      "category": "github",
+      "description": "open issue count summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-license-mix-summary-01",
+      "category": "github",
+      "description": "license distribution (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-language-mix-summary-01",
+      "category": "github",
+      "description": "language distribution (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-repository-topic-mix-summary-01",
+      "category": "github",
+      "description": "topic distribution (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-public-events-summary-01",
+      "category": "github",
+      "description": "public organization event summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-public-projects-summary-01",
+      "category": "github",
+      "description": "public project metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-public-packages-summary-01",
+      "category": "github",
+      "description": "public package metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-public-gists-count-summary-01",
+      "category": "github",
+      "description": "public gist count where available (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "org-public-repository-rules-summary-01",
+      "category": "github",
+      "description": "public repository rules metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-metadata-summary-01",
+      "category": "github",
+      "description": "repository metadata snapshot (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-readme-metadata-summary-01",
+      "category": "github",
+      "description": "README metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-license-metadata-summary-01",
+      "category": "github",
+      "description": "license metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-topics-summary-01",
+      "category": "github",
+      "description": "topic metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-languages-summary-01",
+      "category": "github",
+      "description": "language metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contributors-summary-summary-01",
+      "category": "github",
+      "description": "aggregate public contributor count (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-commits-summary-summary-01",
+      "category": "github",
+      "description": "aggregate commit metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-commit-activity-summary-01",
+      "category": "github",
+      "description": "weekly commit activity (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-commit-frequency-summary-01",
+      "category": "github",
+      "description": "commit frequency summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-release-summary-summary-01",
+      "category": "github",
+      "description": "release metadata summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-tag-summary-summary-01",
+      "category": "github",
+      "description": "tag metadata summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-branch-summary-summary-01",
+      "category": "github",
+      "description": "branch metadata summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-issue-summary-summary-01",
+      "category": "github",
+      "description": "issue state summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pull-summary-summary-01",
+      "category": "github",
+      "description": "pull request state summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-milestone-summary-summary-01",
+      "category": "github",
+      "description": "milestone metadata summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-workflow-summary-summary-01",
+      "category": "github",
+      "description": "Actions workflow metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-workflow-runs-summary-summary-01",
+      "category": "github",
+      "description": "public workflow run status summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-deployment-summary-summary-01",
+      "category": "github",
+      "description": "deployment metadata summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-environment-summary-summary-01",
+      "category": "github",
+      "description": "environment metadata summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pages-summary-summary-01",
+      "category": "github",
+      "description": "GitHub Pages metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-security-advisories-summary-summary-01",
+      "category": "github",
+      "description": "published security advisory metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-dependabot-alerts-summary-summary-01",
+      "category": "github",
+      "description": "publicly available dependency alert summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-code-of-conduct-summary-01",
+      "category": "github",
+      "description": "code of conduct file presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contributing-guide-summary-01",
+      "category": "github",
+      "description": "contributing guide presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-support-guide-summary-01",
+      "category": "github",
+      "description": "support guide presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-funding-config-summary-01",
+      "category": "github",
+      "description": "funding configuration presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-issue-template-list-summary-01",
+      "category": "github",
+      "description": "issue template file inventory (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pull-template-summary-01",
+      "category": "github",
+      "description": "pull request template presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-editorconfig-summary-01",
+      "category": "github",
+      "description": "EditorConfig presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-git-attributes-summary-01",
+      "category": "github",
+      "description": "gitattributes presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-gitignore-summary-01",
+      "category": "github",
+      "description": "gitignore presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-license-file-path-summary-01",
+      "category": "github",
+      "description": "license file path metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-readme-file-path-summary-01",
+      "category": "github",
+      "description": "README path metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-default-branch-protection-summary-01",
+      "category": "github",
+      "description": "public branch protection metadata when available (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-community-profile-summary-01",
+      "category": "github",
+      "description": "community profile health metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-compare-summary-summary-01",
+      "category": "github",
+      "description": "public branch comparison summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-fork-network-summary-summary-01",
+      "category": "github",
+      "description": "aggregate fork network metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-archive-download-metadata-summary-01",
+      "category": "github",
+      "description": "source archive metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contents-root-list-summary-01",
+      "category": "github",
+      "description": "root directory names only (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contents-docs-list-summary-01",
+      "category": "github",
+      "description": "documentation directory names only (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-contents-config-list-summary-01",
+      "category": "github",
+      "description": "public configuration filenames only (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-citation-file-summary-01",
+      "category": "github",
+      "description": "CITATION file presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-security-md-summary-01",
+      "category": "github",
+      "description": "SECURITY file presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-funding-yml-summary-01",
+      "category": "github",
+      "description": "FUNDING file presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-codeowners-presence-summary-01",
+      "category": "github",
+      "description": "CODEOWNERS file presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-dependabot-config-summary-01",
+      "category": "github",
+      "description": "Dependabot config presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-renovate-config-summary-01",
+      "category": "github",
+      "description": "Renovate config presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-devcontainer-config-summary-01",
+      "category": "github",
+      "description": "devcontainer config presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-codespaces-config-summary-01",
+      "category": "github",
+      "description": "Codespaces config presence (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pages-build-type-summary-01",
+      "category": "github",
+      "description": "Pages build metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-template-status-summary-01",
+      "category": "github",
+      "description": "template repository flag (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-visibility-status-summary-01",
+      "category": "github",
+      "description": "public visibility metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-created-date-summary-01",
+      "category": "github",
+      "description": "repository creation timestamp (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-updated-date-summary-01",
+      "category": "github",
+      "description": "repository update timestamp (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-pushed-date-summary-01",
+      "category": "github",
+      "description": "last push timestamp (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-size-metadata-summary-01",
+      "category": "github",
+      "description": "repository size metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-default-branch-summary-01",
+      "category": "github",
+      "description": "default branch metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-open-issues-count-summary-01",
+      "category": "github",
+      "description": "open issue count (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-fork-count-summary-01",
+      "category": "github",
+      "description": "fork count (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-star-count-summary-01",
+      "category": "github",
+      "description": "star count (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-watcher-count-summary-01",
+      "category": "github",
+      "description": "watcher count (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-network-count-summary-01",
+      "category": "github",
+      "description": "network count (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-license-spdx-summary-01",
+      "category": "github",
+      "description": "SPDX license identifier (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-language-primary-summary-01",
+      "category": "github",
+      "description": "primary language metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-topics-list-summary-01",
+      "category": "github",
+      "description": "repository topics list (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-release-latest-summary-01",
+      "category": "github",
+      "description": "latest public release metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-tag-latest-summary-01",
+      "category": "github",
+      "description": "latest public tag metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-branch-names-summary-01",
+      "category": "github",
+      "description": "public branch names (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-milestone-counts-summary-01",
+      "category": "github",
+      "description": "milestone counts (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-discussion-categories-summary-01",
+      "category": "github",
+      "description": "public discussion category metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-action-workflow-files-summary-01",
+      "category": "github",
+      "description": "workflow filenames only (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-public-pages-url-summary-01",
+      "category": "github",
+      "description": "public Pages URL metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-archive-state-summary-01",
+      "category": "github",
+      "description": "archived state flag (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-fork-state-summary-01",
+      "category": "github",
+      "description": "fork state flag (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-issue-feature-state-summary-01",
+      "category": "github",
+      "description": "issues feature flag (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-wiki-feature-state-summary-01",
+      "category": "github",
+      "description": "wiki feature flag (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-discussion-feature-state-summary-01",
+      "category": "github",
+      "description": "discussions feature flag (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-projects-feature-state-summary-01",
+      "category": "github",
+      "description": "projects feature flag (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-security-feature-state-summary-01",
+      "category": "github",
+      "description": "security feature flag (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-squash-merge-setting-summary-01",
+      "category": "github",
+      "description": "merge method setting metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-merge-commit-setting-summary-01",
+      "category": "github",
+      "description": "merge method setting metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-rebase-merge-setting-summary-01",
+      "category": "github",
+      "description": "merge method setting metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-delete-branch-setting-summary-01",
+      "category": "github",
+      "description": "branch cleanup setting metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-allow-forking-setting-summary-01",
+      "category": "github",
+      "description": "fork setting metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-web-commit-signoff-setting-summary-01",
+      "category": "github",
+      "description": "commit signoff setting metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-license-file-metadata-summary-01",
+      "category": "github",
+      "description": "license file metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-readme-size-metadata-summary-01",
+      "category": "github",
+      "description": "README size metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-source-languages-summary-01",
+      "category": "github",
+      "description": "language byte-count summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-release-prerelease-count-summary-01",
+      "category": "github",
+      "description": "prerelease count summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-release-draft-count-summary-01",
+      "category": "github",
+      "description": "draft release count summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "repo-tag-count-summary-01",
+      "category": "github",
+      "description": "tag count summary (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-a",
+      "category": "domains",
+      "description": "a DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-aaaa",
+      "category": "domains",
+      "description": "aaaa DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-mx-extended",
+      "category": "domains",
+      "description": "mx DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-ns-extended",
+      "category": "domains",
+      "description": "ns DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-extended",
+      "category": "domains",
+      "description": "txt DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-caa-extended",
+      "category": "domains",
+      "description": "caa DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-cname-extended",
+      "category": "domains",
+      "description": "cname DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-soa-extended",
+      "category": "domains",
+      "description": "soa DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-ptr",
+      "category": "domains",
+      "description": "ptr DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-srv",
+      "category": "domains",
+      "description": "srv DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-https",
+      "category": "domains",
+      "description": "https DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-tlsa",
+      "category": "domains",
+      "description": "tlsa DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-naptr",
+      "category": "domains",
+      "description": "naptr DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-ds",
+      "category": "domains",
+      "description": "ds DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-dnskey",
+      "category": "domains",
+      "description": "dnskey DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-sshfp",
+      "category": "domains",
+      "description": "sshfp DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-rp",
+      "category": "domains",
+      "description": "rp DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-loc",
+      "category": "domains",
+      "description": "loc DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-hinfo",
+      "category": "domains",
+      "description": "hinfo DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-cert",
+      "category": "domains",
+      "description": "cert DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-svcb",
+      "category": "domains",
+      "description": "svcb DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-any",
+      "category": "domains",
+      "description": "any DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-mx-priority",
+      "category": "domains",
+      "description": "mx priority DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-ns-hostname",
+      "category": "domains",
+      "description": "ns hostname DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-spf",
+      "category": "domains",
+      "description": "txt spf DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-dmarc",
+      "category": "domains",
+      "description": "txt dmarc DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-bimi",
+      "category": "domains",
+      "description": "txt bimi DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-google-site-verification",
+      "category": "domains",
+      "description": "txt google site verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-ms-domain-verification",
+      "category": "domains",
+      "description": "txt ms domain verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-domainkey",
+      "category": "domains",
+      "description": "txt domainkey DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-acme-challenge",
+      "category": "domains",
+      "description": "txt acme challenge DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-atproto",
+      "category": "domains",
+      "description": "txt atproto DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-github-domain-verification",
+      "category": "domains",
+      "description": "txt github domain verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-facebook-domain-verification",
+      "category": "domains",
+      "description": "txt facebook domain verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-apple-domain-verification",
+      "category": "domains",
+      "description": "txt apple domain verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-mailchimp-verification",
+      "category": "domains",
+      "description": "txt mailchimp verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-slack-domain-verification",
+      "category": "domains",
+      "description": "txt slack domain verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-notion-verification",
+      "category": "domains",
+      "description": "txt notion verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-shopify-verification",
+      "category": "domains",
+      "description": "txt shopify verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-zoom-verification",
+      "category": "domains",
+      "description": "txt zoom verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-dropbox-verification",
+      "category": "domains",
+      "description": "txt dropbox verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-atlassian-verification",
+      "category": "domains",
+      "description": "txt atlassian verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-salesforce-verification",
+      "category": "domains",
+      "description": "txt salesforce verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-hubspot-verification",
+      "category": "domains",
+      "description": "txt hubspot verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-sendgrid-verification",
+      "category": "domains",
+      "description": "txt sendgrid verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-mailgun-verification",
+      "category": "domains",
+      "description": "txt mailgun verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-postmark-verification",
+      "category": "domains",
+      "description": "txt postmark verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-fastmail-verification",
+      "category": "domains",
+      "description": "txt fastmail verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-protonmail-verification",
+      "category": "domains",
+      "description": "txt protonmail verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-yandex-verification",
+      "category": "domains",
+      "description": "txt yandex verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-amazon-ses-verification",
+      "category": "domains",
+      "description": "txt amazon ses verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-cloudflare-verification",
+      "category": "domains",
+      "description": "txt cloudflare verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-vercel-verification",
+      "category": "domains",
+      "description": "txt vercel verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-netlify-verification",
+      "category": "domains",
+      "description": "txt netlify verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-heroku-verification",
+      "category": "domains",
+      "description": "txt heroku verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-digitalocean-verification",
+      "category": "domains",
+      "description": "txt digitalocean verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-azure-verification",
+      "category": "domains",
+      "description": "txt azure verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-google-cloud-verification",
+      "category": "domains",
+      "description": "txt google cloud verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-aws-verification",
+      "category": "domains",
+      "description": "txt aws verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-zoho-verification",
+      "category": "domains",
+      "description": "txt zoho verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-wordpress-verification",
+      "category": "domains",
+      "description": "txt wordpress verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-wix-verification",
+      "category": "domains",
+      "description": "txt wix verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-squarespace-verification",
+      "category": "domains",
+      "description": "txt squarespace verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-webflow-verification",
+      "category": "domains",
+      "description": "txt webflow verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-gitlab-verification",
+      "category": "domains",
+      "description": "txt gitlab verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-bitbucket-verification",
+      "category": "domains",
+      "description": "txt bitbucket verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-pinterest-verification",
+      "category": "domains",
+      "description": "txt pinterest verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-tiktok-verification",
+      "category": "domains",
+      "description": "txt tiktok verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-linkedin-verification",
+      "category": "domains",
+      "description": "txt linkedin verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-x-verification",
+      "category": "domains",
+      "description": "txt x verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-mastodon-verification",
+      "category": "domains",
+      "description": "txt mastodon verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-matrix-verification",
+      "category": "domains",
+      "description": "txt matrix verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-element-verification",
+      "category": "domains",
+      "description": "txt element verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-discord-verification",
+      "category": "domains",
+      "description": "txt discord verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-telegram-verification",
+      "category": "domains",
+      "description": "txt telegram verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-whatsapp-verification",
+      "category": "domains",
+      "description": "txt whatsapp verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-reddit-verification",
+      "category": "domains",
+      "description": "txt reddit verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-medium-verification",
+      "category": "domains",
+      "description": "txt medium verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-substack-verification",
+      "category": "domains",
+      "description": "txt substack verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-canonical-verification",
+      "category": "domains",
+      "description": "txt canonical verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-spotify-verification",
+      "category": "domains",
+      "description": "txt spotify verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-apple-music-verification",
+      "category": "domains",
+      "description": "txt apple music verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-youtube-verification",
+      "category": "domains",
+      "description": "txt youtube verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-twitch-verification",
+      "category": "domains",
+      "description": "txt twitch verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-steam-verification",
+      "category": "domains",
+      "description": "txt steam verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-epic-verification",
+      "category": "domains",
+      "description": "txt epic verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-unity-verification",
+      "category": "domains",
+      "description": "txt unity verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-unreal-verification",
+      "category": "domains",
+      "description": "txt unreal verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-npm-verification",
+      "category": "domains",
+      "description": "txt npm verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-pypi-verification",
+      "category": "domains",
+      "description": "txt pypi verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-rubygems-verification",
+      "category": "domains",
+      "description": "txt rubygems verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-crates-verification",
+      "category": "domains",
+      "description": "txt crates verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-docker-verification",
+      "category": "domains",
+      "description": "txt docker verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-kubernetes-verification",
+      "category": "domains",
+      "description": "txt kubernetes verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-openssf-verification",
+      "category": "domains",
+      "description": "txt openssf verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-letsencrypt-verification",
+      "category": "domains",
+      "description": "txt letsencrypt verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-ssl-verification",
+      "category": "domains",
+      "description": "txt ssl verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-issuer-verification",
+      "category": "domains",
+      "description": "txt issuer verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-dns-provider-verification",
+      "category": "domains",
+      "description": "txt dns provider verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-registrar-verification",
+      "category": "domains",
+      "description": "txt registrar verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-cdn-verification",
+      "category": "domains",
+      "description": "txt cdn verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-email-provider-verification",
+      "category": "domains",
+      "description": "txt email provider verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-status-page-verification",
+      "category": "domains",
+      "description": "txt status page verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-monitoring-verification",
+      "category": "domains",
+      "description": "txt monitoring verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-analytics-verification",
+      "category": "domains",
+      "description": "txt analytics verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-advertising-verification",
+      "category": "domains",
+      "description": "txt advertising verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-payment-verification",
+      "category": "domains",
+      "description": "txt payment verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-customer-support-verification",
+      "category": "domains",
+      "description": "txt customer support verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-identity-provider-verification",
+      "category": "domains",
+      "description": "txt identity provider verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-sso-verification",
+      "category": "domains",
+      "description": "txt sso verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-privacy-verification",
+      "category": "domains",
+      "description": "txt privacy verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-cookie-consent-verification",
+      "category": "domains",
+      "description": "txt cookie consent verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-accessibility-verification",
+      "category": "domains",
+      "description": "txt accessibility verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-legal-verification",
+      "category": "domains",
+      "description": "txt legal verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-brand-verification",
+      "category": "domains",
+      "description": "txt brand verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-app-verification",
+      "category": "domains",
+      "description": "txt app verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-api-verification",
+      "category": "domains",
+      "description": "txt api verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-docs-verification",
+      "category": "domains",
+      "description": "txt docs verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-community-verification",
+      "category": "domains",
+      "description": "txt community verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-open-source-verification",
+      "category": "domains",
+      "description": "txt open source verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-research-verification",
+      "category": "domains",
+      "description": "txt research verification DNS record lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "web-title",
+      "category": "web",
+      "description": "title public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-description",
+      "category": "web",
+      "description": "description public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-keywords",
+      "category": "web",
+      "description": "keywords public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-canonical",
+      "category": "web",
+      "description": "canonical public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-language-extended",
+      "category": "web",
+      "description": "language public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-charset",
+      "category": "web",
+      "description": "charset public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-viewport",
+      "category": "web",
+      "description": "viewport public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-robots-meta",
+      "category": "web",
+      "description": "robots meta public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-generator",
+      "category": "web",
+      "description": "generator public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-theme-color",
+      "category": "web",
+      "description": "theme color public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-author-meta",
+      "category": "web",
+      "description": "author meta public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-publisher-meta",
+      "category": "web",
+      "description": "publisher meta public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-application-name",
+      "category": "web",
+      "description": "application name public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-referrer-meta",
+      "category": "web",
+      "description": "referrer meta public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-color-scheme",
+      "category": "web",
+      "description": "color scheme public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-og-title",
+      "category": "web",
+      "description": "og title public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-og-description",
+      "category": "web",
+      "description": "og description public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-og-image",
+      "category": "web",
+      "description": "og image public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-og-url",
+      "category": "web",
+      "description": "og url public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-og-type",
+      "category": "web",
+      "description": "og type public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-og-site-name",
+      "category": "web",
+      "description": "og site name public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-og-locale",
+      "category": "web",
+      "description": "og locale public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-twitter-card",
+      "category": "web",
+      "description": "twitter card public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-twitter-title",
+      "category": "web",
+      "description": "twitter title public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-twitter-description",
+      "category": "web",
+      "description": "twitter description public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-twitter-image",
+      "category": "web",
+      "description": "twitter image public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-twitter-site",
+      "category": "web",
+      "description": "twitter site public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-twitter-creator",
+      "category": "web",
+      "description": "twitter creator public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-favicon-extended",
+      "category": "web",
+      "description": "favicon public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-manifest-extended",
+      "category": "web",
+      "description": "manifest public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-feed",
+      "category": "web",
+      "description": "feed public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-rss",
+      "category": "web",
+      "description": "rss public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-atom",
+      "category": "web",
+      "description": "atom public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-sitemap",
+      "category": "web",
+      "description": "sitemap public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-robots-txt",
+      "category": "web",
+      "description": "robots txt public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-security-txt",
+      "category": "web",
+      "description": "security txt public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-humans-txt",
+      "category": "web",
+      "description": "humans txt public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-ads-txt",
+      "category": "web",
+      "description": "ads txt public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-app-ads-txt",
+      "category": "web",
+      "description": "app ads txt public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-security-contact",
+      "category": "web",
+      "description": "security contact public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-well-known-links",
+      "category": "web",
+      "description": "well known links public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-openid-config",
+      "category": "web",
+      "description": "openid config public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-webfinger",
+      "category": "web",
+      "description": "webfinger public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-host-meta",
+      "category": "web",
+      "description": "host meta public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-change-password",
+      "category": "web",
+      "description": "change password public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-assetlinks",
+      "category": "web",
+      "description": "assetlinks public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-apple-association",
+      "category": "web",
+      "description": "apple association public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-mta-sts",
+      "category": "web",
+      "description": "mta sts public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-dnt-policy",
+      "category": "web",
+      "description": "dnt policy public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-status-code",
+      "category": "web",
+      "description": "status code public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-content-type",
+      "category": "web",
+      "description": "content type public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-content-length",
+      "category": "web",
+      "description": "content length public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-content-encoding",
+      "category": "web",
+      "description": "content encoding public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-server-header",
+      "category": "web",
+      "description": "server header public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-date-header",
+      "category": "web",
+      "description": "date header public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-etag",
+      "category": "web",
+      "description": "etag public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-last-modified",
+      "category": "web",
+      "description": "last modified public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cache-control",
+      "category": "web",
+      "description": "cache control public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-expires",
+      "category": "web",
+      "description": "expires public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-vary",
+      "category": "web",
+      "description": "vary public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-accept-ranges",
+      "category": "web",
+      "description": "accept ranges public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-hsts-extended",
+      "category": "web",
+      "description": "hsts public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-csp-extended",
+      "category": "web",
+      "description": "csp public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-csp-report-only",
+      "category": "web",
+      "description": "csp report only public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-x-frame-options-extended",
+      "category": "web",
+      "description": "x frame options public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-x-content-type-options-extended",
+      "category": "web",
+      "description": "x content type options public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-referrer-policy-extended",
+      "category": "web",
+      "description": "referrer policy public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-permissions-policy-extended",
+      "category": "web",
+      "description": "permissions policy public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cross-origin-opener",
+      "category": "web",
+      "description": "cross origin opener public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cross-origin-resource",
+      "category": "web",
+      "description": "cross origin resource public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cross-origin-embedder",
+      "category": "web",
+      "description": "cross origin embedder public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cross-origin-isolation",
+      "category": "web",
+      "description": "cross origin isolation public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cors",
+      "category": "web",
+      "description": "cors public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cors-methods",
+      "category": "web",
+      "description": "cors methods public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cors-headers-extended",
+      "category": "web",
+      "description": "cors headers public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cors-origin",
+      "category": "web",
+      "description": "cors origin public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cookie-flags-extended",
+      "category": "web",
+      "description": "cookie flags public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cookie-count",
+      "category": "web",
+      "description": "cookie count public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-redirect-target",
+      "category": "web",
+      "description": "redirect target public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-redirect-status",
+      "category": "web",
+      "description": "redirect status public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-redirect-scheme",
+      "category": "web",
+      "description": "redirect scheme public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-redirect-host",
+      "category": "web",
+      "description": "redirect host public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-https-availability",
+      "category": "web",
+      "description": "https availability public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-http-https-consistency",
+      "category": "web",
+      "description": "http https consistency public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-www-apex-consistency",
+      "category": "web",
+      "description": "www apex consistency public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-trailing-slash-consistency",
+      "category": "web",
+      "description": "trailing slash consistency public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-compression-support",
+      "category": "web",
+      "description": "compression support public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-brotli-support",
+      "category": "web",
+      "description": "brotli support public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-gzip-support",
+      "category": "web",
+      "description": "gzip support public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-http2-advertisement",
+      "category": "web",
+      "description": "http2 advertisement public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-http3-advertisement",
+      "category": "web",
+      "description": "http3 advertisement public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-alt-svc",
+      "category": "web",
+      "description": "alt svc public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-link-header",
+      "category": "web",
+      "description": "link header public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-preload-hints",
+      "category": "web",
+      "description": "preload hints public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-dns-prefetch-hints",
+      "category": "web",
+      "description": "dns prefetch hints public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-preconnect-hints",
+      "category": "web",
+      "description": "preconnect hints public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-resource-hints",
+      "category": "web",
+      "description": "resource hints public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-html-size",
+      "category": "web",
+      "description": "html size public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-html-language",
+      "category": "web",
+      "description": "html language public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "web-html-doctype",
+      "category": "web",
+      "description": "html doctype public website metadata inspection",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-protocol",
+      "category": "certificates",
+      "description": "protocol public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-cipher",
+      "category": "certificates",
+      "description": "cipher public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-subject",
+      "category": "certificates",
+      "description": "subject public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-issuer",
+      "category": "certificates",
+      "description": "issuer public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-san",
+      "category": "certificates",
+      "description": "san public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-not-before",
+      "category": "certificates",
+      "description": "not before public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-not-after",
+      "category": "certificates",
+      "description": "not after public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-expiry-days",
+      "category": "certificates",
+      "description": "expiry days public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-serial",
+      "category": "certificates",
+      "description": "serial public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-signature-algorithm",
+      "category": "certificates",
+      "description": "signature algorithm public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-public-key-algorithm",
+      "category": "certificates",
+      "description": "public key algorithm public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-public-key-size",
+      "category": "certificates",
+      "description": "public key size public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-fingerprint-sha1",
+      "category": "certificates",
+      "description": "fingerprint sha1 public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-fingerprint-sha256",
+      "category": "certificates",
+      "description": "fingerprint sha256 public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-self-issued-flag",
+      "category": "certificates",
+      "description": "self issued flag public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-chain-length",
+      "category": "certificates",
+      "description": "chain length public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-chain-subjects",
+      "category": "certificates",
+      "description": "chain subjects public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-chain-issuers",
+      "category": "certificates",
+      "description": "chain issuers public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-hostname-match",
+      "category": "certificates",
+      "description": "hostname match public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-wildcard-san-count",
+      "category": "certificates",
+      "description": "wildcard san count public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-dns-san-count",
+      "category": "certificates",
+      "description": "dns san count public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-ip-san-count",
+      "category": "certificates",
+      "description": "ip san count public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-email-san-count",
+      "category": "certificates",
+      "description": "email san count public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-policy-oids",
+      "category": "certificates",
+      "description": "policy oids public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-extended-key-usage",
+      "category": "certificates",
+      "description": "extended key usage public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-key-usage",
+      "category": "certificates",
+      "description": "key usage public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-basic-constraints",
+      "category": "certificates",
+      "description": "basic constraints public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-subject-country",
+      "category": "certificates",
+      "description": "subject country public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-subject-organization",
+      "category": "certificates",
+      "description": "subject organization public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-issuer-country",
+      "category": "certificates",
+      "description": "issuer country public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-issuer-organization",
+      "category": "certificates",
+      "description": "issuer organization public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-certificate-version",
+      "category": "certificates",
+      "description": "certificate version public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-ocsp-url",
+      "category": "certificates",
+      "description": "ocsp url public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-crl-url",
+      "category": "certificates",
+      "description": "crl url public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-ca-issuers-url",
+      "category": "certificates",
+      "description": "ca issuers url public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-aia-extension",
+      "category": "certificates",
+      "description": "aia extension public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-ocsp-stapling-hint",
+      "category": "certificates",
+      "description": "ocsp stapling hint public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-sct-extension",
+      "category": "certificates",
+      "description": "sct extension public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-ct-log-hints",
+      "category": "certificates",
+      "description": "ct log hints public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-certificate-transparency-links",
+      "category": "certificates",
+      "description": "certificate transparency links public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-alpn",
+      "category": "certificates",
+      "description": "tls alpn public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-session-resumption",
+      "category": "certificates",
+      "description": "tls session resumption public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-compression",
+      "category": "certificates",
+      "description": "tls compression public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-renegotiation",
+      "category": "certificates",
+      "description": "tls renegotiation public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-early-data",
+      "category": "certificates",
+      "description": "tls early data public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-curve",
+      "category": "certificates",
+      "description": "tls curve public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-signature-scheme",
+      "category": "certificates",
+      "description": "tls signature scheme public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-key-exchange",
+      "category": "certificates",
+      "description": "tls key exchange public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-server-name",
+      "category": "certificates",
+      "description": "tls server name public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-handshake-time",
+      "category": "certificates",
+      "description": "tls handshake time public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-alert-summary",
+      "category": "certificates",
+      "description": "tls alert summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-version-support",
+      "category": "certificates",
+      "description": "tls version support public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cipher-preference",
+      "category": "certificates",
+      "description": "tls cipher preference public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-match",
+      "category": "certificates",
+      "description": "tls cert match public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-expiry-window",
+      "category": "certificates",
+      "description": "tls cert expiry window public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-validity-window",
+      "category": "certificates",
+      "description": "tls cert validity window public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-chain-completeness",
+      "category": "certificates",
+      "description": "tls chain completeness public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-chain-order",
+      "category": "certificates",
+      "description": "tls chain order public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-chain-root-hint",
+      "category": "certificates",
+      "description": "tls chain root hint public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-leaf-ca-flag",
+      "category": "certificates",
+      "description": "tls leaf ca flag public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-ca-name",
+      "category": "certificates",
+      "description": "tls ca name public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-policy-summary",
+      "category": "certificates",
+      "description": "tls cert policy summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-extension-summary",
+      "category": "certificates",
+      "description": "tls cert extension summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-subject-summary",
+      "category": "certificates",
+      "description": "tls cert subject summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-issuer-summary",
+      "category": "certificates",
+      "description": "tls cert issuer summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-san-summary",
+      "category": "certificates",
+      "description": "tls cert san summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-fingerprint-summary",
+      "category": "certificates",
+      "description": "tls cert fingerprint summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-key-summary",
+      "category": "certificates",
+      "description": "tls cert key summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-signature-summary",
+      "category": "certificates",
+      "description": "tls cert signature summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-validity-summary",
+      "category": "certificates",
+      "description": "tls cert validity summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-chain-summary",
+      "category": "certificates",
+      "description": "tls cert chain summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-transparency-summary",
+      "category": "certificates",
+      "description": "tls cert transparency summary public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-revocation-hints",
+      "category": "certificates",
+      "description": "tls cert revocation hints public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-name-coverage",
+      "category": "certificates",
+      "description": "tls cert name coverage public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-host-coverage",
+      "category": "certificates",
+      "description": "tls cert host coverage public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-ip-coverage",
+      "category": "certificates",
+      "description": "tls cert ip coverage public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-renewal-window",
+      "category": "certificates",
+      "description": "tls cert renewal window public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-days-remaining",
+      "category": "certificates",
+      "description": "tls cert days remaining public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-days-active",
+      "category": "certificates",
+      "description": "tls cert days active public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-date-format",
+      "category": "certificates",
+      "description": "tls cert date format public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-serial-format",
+      "category": "certificates",
+      "description": "tls cert serial format public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-subject-alt-count",
+      "category": "certificates",
+      "description": "tls cert subject alt count public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-issuer-alt-count",
+      "category": "certificates",
+      "description": "tls cert issuer alt count public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-extension-count",
+      "category": "certificates",
+      "description": "tls cert extension count public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-policy-count",
+      "category": "certificates",
+      "description": "tls cert policy count public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-key-usage-count",
+      "category": "certificates",
+      "description": "tls cert key usage count public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-eku-count",
+      "category": "certificates",
+      "description": "tls cert eku count public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-chain-depth",
+      "category": "certificates",
+      "description": "tls cert chain depth public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-path-length",
+      "category": "certificates",
+      "description": "tls cert path length public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-ca-status",
+      "category": "certificates",
+      "description": "tls cert ca status public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-wildcard-status",
+      "category": "certificates",
+      "description": "tls cert wildcard status public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cert-tls-cert-self-signed-status",
+      "category": "certificates",
+      "description": "tls cert self signed status public TLS certificate metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap",
+      "category": "network",
+      "description": "ip rdap public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn",
+      "category": "network",
+      "description": "ip asn public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-prefix",
+      "category": "network",
+      "description": "ip prefix public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-country",
+      "category": "network",
+      "description": "ip country public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-region",
+      "category": "network",
+      "description": "ip region public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-city-coarse",
+      "category": "network",
+      "description": "ip city coarse public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-timezone",
+      "category": "network",
+      "description": "ip timezone public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-organization",
+      "category": "network",
+      "description": "ip organization public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-name",
+      "category": "network",
+      "description": "ip network name public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-registry",
+      "category": "network",
+      "description": "ip registry public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-allocation-date",
+      "category": "network",
+      "description": "ip allocation date public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-allocation-status",
+      "category": "network",
+      "description": "ip allocation status public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-prefix-length",
+      "category": "network",
+      "description": "ip prefix length public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-cidr",
+      "category": "network",
+      "description": "ip cidr public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-reverse-dns",
+      "category": "network",
+      "description": "ip reverse dns public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-forward-confirmation",
+      "category": "network",
+      "description": "ip forward confirmation public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-version",
+      "category": "network",
+      "description": "ip version public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-address-type",
+      "category": "network",
+      "description": "ip address type public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-global-routability",
+      "category": "network",
+      "description": "ip global routability public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-special-purpose",
+      "category": "network",
+      "description": "ip special purpose public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-geolocation-coarse",
+      "category": "network",
+      "description": "ip geolocation coarse public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-connection-type",
+      "category": "network",
+      "description": "ip connection type public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-isp-name",
+      "category": "network",
+      "description": "ip isp name public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-domain-hint",
+      "category": "network",
+      "description": "ip domain hint public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-hostname-hint",
+      "category": "network",
+      "description": "ip hostname hint public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-anycast-hint",
+      "category": "network",
+      "description": "ip anycast hint public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-abuse-contact-presence",
+      "category": "network",
+      "description": "ip abuse contact presence public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rir-source",
+      "category": "network",
+      "description": "ip rir source public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-events",
+      "category": "network",
+      "description": "ip rdap events public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-links",
+      "category": "network",
+      "description": "ip rdap links public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-entities-summary",
+      "category": "network",
+      "description": "ip rdap entities summary public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-status",
+      "category": "network",
+      "description": "ip rdap status public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-notices",
+      "category": "network",
+      "description": "ip rdap notices public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-port43",
+      "category": "network",
+      "description": "ip rdap port43 public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-network-type",
+      "category": "network",
+      "description": "ip rdap network type public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-country",
+      "category": "network",
+      "description": "ip rdap country public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-name",
+      "category": "network",
+      "description": "ip rdap name public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-handle",
+      "category": "network",
+      "description": "ip rdap handle public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-start-address",
+      "category": "network",
+      "description": "ip rdap start address public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-end-address",
+      "category": "network",
+      "description": "ip rdap end address public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-parent-handle",
+      "category": "network",
+      "description": "ip rdap parent handle public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-cidr0",
+      "category": "network",
+      "description": "ip rdap cidr0 public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-registration-date",
+      "category": "network",
+      "description": "ip rdap registration date public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-last-changed",
+      "category": "network",
+      "description": "ip rdap last changed public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-expiry-date",
+      "category": "network",
+      "description": "ip rdap expiry date public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-last-update",
+      "category": "network",
+      "description": "ip rdap last update public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-object-class",
+      "category": "network",
+      "description": "ip rdap object class public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-remarks-summary",
+      "category": "network",
+      "description": "ip rdap remarks summary public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-rdap-public-links",
+      "category": "network",
+      "description": "ip rdap public links public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-number",
+      "category": "network",
+      "description": "ip asn number public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-name",
+      "category": "network",
+      "description": "ip asn name public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-country",
+      "category": "network",
+      "description": "ip asn country public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-prefix-count",
+      "category": "network",
+      "description": "ip asn prefix count public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-rir",
+      "category": "network",
+      "description": "ip asn rir public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-registry-date",
+      "category": "network",
+      "description": "ip asn registry date public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-last-change",
+      "category": "network",
+      "description": "ip asn last change public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-route-origin",
+      "category": "network",
+      "description": "ip asn route origin public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-organization",
+      "category": "network",
+      "description": "ip asn organization public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-description",
+      "category": "network",
+      "description": "ip asn description public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-status",
+      "category": "network",
+      "description": "ip asn status public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-asn-public-links",
+      "category": "network",
+      "description": "ip asn public links public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-summary",
+      "category": "network",
+      "description": "ip network summary public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-location-hint",
+      "category": "network",
+      "description": "ip network location hint public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-registration-hint",
+      "category": "network",
+      "description": "ip network registration hint public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-status-hint",
+      "category": "network",
+      "description": "ip network status hint public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-owner-type",
+      "category": "network",
+      "description": "ip network owner type public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-parent-summary",
+      "category": "network",
+      "description": "ip network parent summary public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-range-summary",
+      "category": "network",
+      "description": "ip network range summary public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-cidr-summary",
+      "category": "network",
+      "description": "ip network cidr summary public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-routing-hint",
+      "category": "network",
+      "description": "ip network routing hint public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-geofeed-hint",
+      "category": "network",
+      "description": "ip network geofeed hint public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-contact-presence",
+      "category": "network",
+      "description": "ip network contact presence public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "net-ip-network-abuse-role-presence",
+      "category": "network",
+      "description": "ip network abuse role presence public network metadata lookup",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-name",
+      "category": "code",
+      "description": "repository name search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-description",
+      "category": "code",
+      "description": "repository description search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-topic",
+      "category": "code",
+      "description": "repository topic search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-language",
+      "category": "code",
+      "description": "repository language search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-license",
+      "category": "code",
+      "description": "repository license search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-readme-term",
+      "category": "code",
+      "description": "repository readme term search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-file-name",
+      "category": "code",
+      "description": "repository file name search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-path-name",
+      "category": "code",
+      "description": "repository path name search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-extension",
+      "category": "code",
+      "description": "repository extension search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-manifest-name",
+      "category": "code",
+      "description": "repository manifest name search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-config-name",
+      "category": "code",
+      "description": "repository config name search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-documentation-name",
+      "category": "code",
+      "description": "repository documentation name search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-example-name",
+      "category": "code",
+      "description": "repository example name search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-test-name",
+      "category": "code",
+      "description": "repository test name search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-build-file",
+      "category": "code",
+      "description": "repository build file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-ci-file",
+      "category": "code",
+      "description": "repository ci file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-container-file",
+      "category": "code",
+      "description": "repository container file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-package-file",
+      "category": "code",
+      "description": "repository package file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-lockfile",
+      "category": "code",
+      "description": "repository lockfile search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-api-spec",
+      "category": "code",
+      "description": "repository api spec search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-openapi-file",
+      "category": "code",
+      "description": "repository openapi file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-graphql-schema",
+      "category": "code",
+      "description": "repository graphql schema search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-proto-file",
+      "category": "code",
+      "description": "repository proto file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-sql-file",
+      "category": "code",
+      "description": "repository sql file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-migration-file",
+      "category": "code",
+      "description": "repository migration file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-dockerfile",
+      "category": "code",
+      "description": "repository dockerfile search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-compose-file",
+      "category": "code",
+      "description": "repository compose file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-makefile",
+      "category": "code",
+      "description": "repository makefile search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-cmake-file",
+      "category": "code",
+      "description": "repository cmake file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-workflow-file",
+      "category": "code",
+      "description": "repository workflow file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-editorconfig",
+      "category": "code",
+      "description": "repository editorconfig search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-gitignore",
+      "category": "code",
+      "description": "repository gitignore search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-license-file",
+      "category": "code",
+      "description": "repository license file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-security-file",
+      "category": "code",
+      "description": "repository security file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-codeowners-file",
+      "category": "code",
+      "description": "repository codeowners file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-contributing-file",
+      "category": "code",
+      "description": "repository contributing file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-citation-file",
+      "category": "code",
+      "description": "repository citation file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-funding-file",
+      "category": "code",
+      "description": "repository funding file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-changelog-file",
+      "category": "code",
+      "description": "repository changelog file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-roadmap-file",
+      "category": "code",
+      "description": "repository roadmap file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-architecture-file",
+      "category": "code",
+      "description": "repository architecture file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-benchmark-file",
+      "category": "code",
+      "description": "repository benchmark file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-performance-file",
+      "category": "code",
+      "description": "repository performance file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-accessibility-file",
+      "category": "code",
+      "description": "repository accessibility file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-localization-file",
+      "category": "code",
+      "description": "repository localization file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-translation-file",
+      "category": "code",
+      "description": "repository translation file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-theme-file",
+      "category": "code",
+      "description": "repository theme file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-plugin-file",
+      "category": "code",
+      "description": "repository plugin file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-extension-file",
+      "category": "code",
+      "description": "repository extension file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-template-file",
+      "category": "code",
+      "description": "repository template file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-sample-file",
+      "category": "code",
+      "description": "repository sample file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-tutorial-file",
+      "category": "code",
+      "description": "repository tutorial file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-notebook-file",
+      "category": "code",
+      "description": "repository notebook file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-dataset-metadata",
+      "category": "code",
+      "description": "repository dataset metadata search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-schema-file",
+      "category": "code",
+      "description": "repository schema file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-types-file",
+      "category": "code",
+      "description": "repository types file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-interface-file",
+      "category": "code",
+      "description": "repository interface file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-header-file",
+      "category": "code",
+      "description": "repository header file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-source-file",
+      "category": "code",
+      "description": "repository source file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-script-file",
+      "category": "code",
+      "description": "repository script file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-static-asset",
+      "category": "code",
+      "description": "repository static asset search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-font-asset",
+      "category": "code",
+      "description": "repository font asset search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-image-asset",
+      "category": "code",
+      "description": "repository image asset search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-svg-asset",
+      "category": "code",
+      "description": "repository svg asset search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-webmanifest-file",
+      "category": "code",
+      "description": "repository webmanifest file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-feed-file",
+      "category": "code",
+      "description": "repository feed file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-sitemap-file",
+      "category": "code",
+      "description": "repository sitemap file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-robots-file",
+      "category": "code",
+      "description": "repository robots file search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-license-spdx",
+      "category": "code",
+      "description": "repository license spdx search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-language-stats",
+      "category": "code",
+      "description": "repository language stats search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-topic-stats",
+      "category": "code",
+      "description": "repository topic stats search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-file-tree-summary",
+      "category": "code",
+      "description": "repository file tree summary search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-documentation-index",
+      "category": "code",
+      "description": "repository documentation index search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-public-api-docs",
+      "category": "code",
+      "description": "repository public api docs search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-package-metadata",
+      "category": "code",
+      "description": "repository package metadata search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-dependency-manifest",
+      "category": "code",
+      "description": "repository dependency manifest search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-build-system-hint",
+      "category": "code",
+      "description": "repository build system hint search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-framework-hint",
+      "category": "code",
+      "description": "repository framework hint search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-test-framework-hint",
+      "category": "code",
+      "description": "repository test framework hint search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "code-repository-ci-provider-hint",
+      "category": "code",
+      "description": "repository ci provider hint search in public source-code metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-dns-provider-hint",
+      "category": "cloud",
+      "description": "dns provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-cdn-provider-hint",
+      "category": "cloud",
+      "description": "cdn provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-hosting-provider-hint",
+      "category": "cloud",
+      "description": "hosting provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-email-provider-hint",
+      "category": "cloud",
+      "description": "email provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-mx-provider-hint",
+      "category": "cloud",
+      "description": "mx provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-nameserver-provider-hint",
+      "category": "cloud",
+      "description": "nameserver provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-certificate-provider-hint",
+      "category": "cloud",
+      "description": "certificate provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-object-storage-domain-hint",
+      "category": "cloud",
+      "description": "object storage domain hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-static-site-hosting-hint",
+      "category": "cloud",
+      "description": "static site hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-pages-hosting-hint",
+      "category": "cloud",
+      "description": "pages hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-app-hosting-hint",
+      "category": "cloud",
+      "description": "app hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-api-hosting-hint",
+      "category": "cloud",
+      "description": "api hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-status-page-provider-hint",
+      "category": "cloud",
+      "description": "status page provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-monitoring-provider-hint",
+      "category": "cloud",
+      "description": "monitoring provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-analytics-provider-hint",
+      "category": "cloud",
+      "description": "analytics provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-tag-manager-provider-hint",
+      "category": "cloud",
+      "description": "tag manager provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-identity-provider-hint",
+      "category": "cloud",
+      "description": "identity provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-sso-provider-hint",
+      "category": "cloud",
+      "description": "sso provider hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-oauth-discovery-hint",
+      "category": "cloud",
+      "description": "oauth discovery hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-openid-discovery-hint",
+      "category": "cloud",
+      "description": "openid discovery hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-well-known-inventory",
+      "category": "cloud",
+      "description": "well known inventory public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-assetlinks-inventory",
+      "category": "cloud",
+      "description": "assetlinks inventory public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-apple-app-site-association",
+      "category": "cloud",
+      "description": "apple app site association public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-mta-sts-policy",
+      "category": "cloud",
+      "description": "mta sts policy public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-dmarc-policy",
+      "category": "cloud",
+      "description": "dmarc policy public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-spf-policy",
+      "category": "cloud",
+      "description": "spf policy public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-bimi-policy",
+      "category": "cloud",
+      "description": "bimi policy public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-tls-reporting-policy",
+      "category": "cloud",
+      "description": "tls reporting policy public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-security-contact-policy",
+      "category": "cloud",
+      "description": "security contact policy public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-security-disclosure-policy",
+      "category": "cloud",
+      "description": "security disclosure policy public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-security-policy-url",
+      "category": "cloud",
+      "description": "security policy url public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-cloudflare-trace-metadata",
+      "category": "cloud",
+      "description": "cloudflare trace metadata public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-cloudfront-header-hint",
+      "category": "cloud",
+      "description": "cloudfront header hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-fastly-header-hint",
+      "category": "cloud",
+      "description": "fastly header hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-akamai-header-hint",
+      "category": "cloud",
+      "description": "akamai header hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-vercel-header-hint",
+      "category": "cloud",
+      "description": "vercel header hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-netlify-header-hint",
+      "category": "cloud",
+      "description": "netlify header hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-github-pages-hint",
+      "category": "cloud",
+      "description": "github pages hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-gitlab-pages-hint",
+      "category": "cloud",
+      "description": "gitlab pages hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-azure-web-app-hint",
+      "category": "cloud",
+      "description": "azure web app hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-aws-cloudfront-hint",
+      "category": "cloud",
+      "description": "aws cloudfront hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-aws-s3-website-hint",
+      "category": "cloud",
+      "description": "aws s3 website hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-google-cloud-storage-hint",
+      "category": "cloud",
+      "description": "google cloud storage hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-firebase-hosting-hint",
+      "category": "cloud",
+      "description": "firebase hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-heroku-hosting-hint",
+      "category": "cloud",
+      "description": "heroku hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-render-hosting-hint",
+      "category": "cloud",
+      "description": "render hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-fly-hosting-hint",
+      "category": "cloud",
+      "description": "fly hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-railway-hosting-hint",
+      "category": "cloud",
+      "description": "railway hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-digitalocean-app-hint",
+      "category": "cloud",
+      "description": "digitalocean app hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-surge-hosting-hint",
+      "category": "cloud",
+      "description": "surge hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-wordpress-hosting-hint",
+      "category": "cloud",
+      "description": "wordpress hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-shopify-hosting-hint",
+      "category": "cloud",
+      "description": "shopify hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-wix-hosting-hint",
+      "category": "cloud",
+      "description": "wix hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-squarespace-hosting-hint",
+      "category": "cloud",
+      "description": "squarespace hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-webflow-hosting-hint",
+      "category": "cloud",
+      "description": "webflow hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-ghost-hosting-hint",
+      "category": "cloud",
+      "description": "ghost hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-pantheon-hosting-hint",
+      "category": "cloud",
+      "description": "pantheon hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-wpengine-hosting-hint",
+      "category": "cloud",
+      "description": "wpengine hosting hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-cloudflare-pages-hint",
+      "category": "cloud",
+      "description": "cloudflare pages hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-cloudflare-workers-hint",
+      "category": "cloud",
+      "description": "cloudflare workers hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-cloudflare-r2-hint",
+      "category": "cloud",
+      "description": "cloudflare r2 hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-azure-front-door-hint",
+      "category": "cloud",
+      "description": "azure front door hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-azure-static-web-app-hint",
+      "category": "cloud",
+      "description": "azure static web app hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-aws-amplify-hint",
+      "category": "cloud",
+      "description": "aws amplify hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-aws-api-gateway-hint",
+      "category": "cloud",
+      "description": "aws api gateway hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-aws-elb-hint",
+      "category": "cloud",
+      "description": "aws elb hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-aws-alb-hint",
+      "category": "cloud",
+      "description": "aws alb hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-gcp-run-hint",
+      "category": "cloud",
+      "description": "gcp run hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-gcp-app-engine-hint",
+      "category": "cloud",
+      "description": "gcp app engine hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-gcp-firebase-hint",
+      "category": "cloud",
+      "description": "gcp firebase hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-gcp-load-balancer-hint",
+      "category": "cloud",
+      "description": "gcp load balancer hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-kubernetes-ingress-hint",
+      "category": "cloud",
+      "description": "kubernetes ingress hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-service-discovery-hint",
+      "category": "cloud",
+      "description": "public service discovery hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-api-base-url-hint",
+      "category": "cloud",
+      "description": "public api base url hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-docs-endpoint-hint",
+      "category": "cloud",
+      "description": "public docs endpoint hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-status-endpoint-hint",
+      "category": "cloud",
+      "description": "public status endpoint hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-health-endpoint-hint",
+      "category": "cloud",
+      "description": "public health endpoint hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-metrics-endpoint-hint",
+      "category": "cloud",
+      "description": "public metrics endpoint hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-well-known-resource-hint",
+      "category": "cloud",
+      "description": "public well known resource hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-robots-policy-hint",
+      "category": "cloud",
+      "description": "public robots policy hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-sitemap-policy-hint",
+      "category": "cloud",
+      "description": "public sitemap policy hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-security-contact-hint",
+      "category": "cloud",
+      "description": "public security contact hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-domain-verification-hint",
+      "category": "cloud",
+      "description": "public domain verification hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-site-association-hint",
+      "category": "cloud",
+      "description": "public site association hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-auth-discovery-hint",
+      "category": "cloud",
+      "description": "public auth discovery hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-mail-policy-hint",
+      "category": "cloud",
+      "description": "public mail policy hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-cdn-cache-hint",
+      "category": "cloud",
+      "description": "public cdn cache hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-edge-location-hint",
+      "category": "cloud",
+      "description": "public edge location hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-public-cloud-region-hint",
+      "category": "cloud",
+      "description": "public cloud region hint public cloud/service configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-dns-provider-hint-summary-01",
+      "category": "cloud",
+      "description": "dns provider hint public cloud/service configuration metadata (normalized summary variant)",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-robots-txt",
+      "category": "documents",
+      "description": "robots txt public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-security-txt",
+      "category": "documents",
+      "description": "security txt public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-sitemap-xml",
+      "category": "documents",
+      "description": "sitemap xml public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-sitemap-index",
+      "category": "documents",
+      "description": "sitemap index public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-sitemap-url-count",
+      "category": "documents",
+      "description": "sitemap url count public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-sitemap-lastmod-summary",
+      "category": "documents",
+      "description": "sitemap lastmod summary public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-sitemap-changefreq-summary",
+      "category": "documents",
+      "description": "sitemap changefreq summary public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-sitemap-priority-summary",
+      "category": "documents",
+      "description": "sitemap priority summary public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-rss-feed",
+      "category": "documents",
+      "description": "rss feed public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-atom-feed",
+      "category": "documents",
+      "description": "atom feed public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-json-feed",
+      "category": "documents",
+      "description": "json feed public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-humans-txt",
+      "category": "documents",
+      "description": "humans txt public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-ads-txt",
+      "category": "documents",
+      "description": "ads txt public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-app-ads-txt",
+      "category": "documents",
+      "description": "app ads txt public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-security-md",
+      "category": "documents",
+      "description": "security md public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-code-of-conduct",
+      "category": "documents",
+      "description": "code of conduct public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-contributing-md",
+      "category": "documents",
+      "description": "contributing md public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-support-md",
+      "category": "documents",
+      "description": "support md public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-readme-md",
+      "category": "documents",
+      "description": "readme md public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-changelog-md",
+      "category": "documents",
+      "description": "changelog md public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-license-file",
+      "category": "documents",
+      "description": "license file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-notice-file",
+      "category": "documents",
+      "description": "notice file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-citation-file",
+      "category": "documents",
+      "description": "citation file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-funding-yml",
+      "category": "documents",
+      "description": "funding yml public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-codeowners-file",
+      "category": "documents",
+      "description": "codeowners file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-editorconfig-file",
+      "category": "documents",
+      "description": "editorconfig file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-gitignore-file",
+      "category": "documents",
+      "description": "gitignore file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-dockerignore-file",
+      "category": "documents",
+      "description": "dockerignore file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-npmrc-file",
+      "category": "documents",
+      "description": "npmrc file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-nvmrc-file",
+      "category": "documents",
+      "description": "nvmrc file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-python-version-file",
+      "category": "documents",
+      "description": "python version file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-tool-versions-file",
+      "category": "documents",
+      "description": "tool versions file public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-editor-settings",
+      "category": "documents",
+      "description": "editor settings public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-directory",
+      "category": "documents",
+      "description": "well known directory public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-security",
+      "category": "documents",
+      "description": "well known security public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-change-password",
+      "category": "documents",
+      "description": "well known change password public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-host-meta",
+      "category": "documents",
+      "description": "well known host meta public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-webfinger",
+      "category": "documents",
+      "description": "well known webfinger public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-openid",
+      "category": "documents",
+      "description": "well known openid public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-mta-sts",
+      "category": "documents",
+      "description": "well known mta sts public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-dnt",
+      "category": "documents",
+      "description": "well known dnt public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-assetlinks",
+      "category": "documents",
+      "description": "well known assetlinks public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-apple-association",
+      "category": "documents",
+      "description": "well known apple association public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-nodeinfo",
+      "category": "documents",
+      "description": "well known nodeinfo public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-oauth-authorization-server",
+      "category": "documents",
+      "description": "well known oauth authorization server public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-oauth-protected-resource",
+      "category": "documents",
+      "description": "well known oauth protected resource public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-jwks",
+      "category": "documents",
+      "description": "well known jwks public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-acme-challenge",
+      "category": "documents",
+      "description": "well known acme challenge public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-caldav",
+      "category": "documents",
+      "description": "well known caldav public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-carddav",
+      "category": "documents",
+      "description": "well known carddav public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-time",
+      "category": "documents",
+      "description": "well known time public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-traffic-advice",
+      "category": "documents",
+      "description": "well known traffic advice public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-webmanifest",
+      "category": "documents",
+      "description": "well known webmanifest public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-site-association",
+      "category": "documents",
+      "description": "well known site association public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-well-known-resource-inventory",
+      "category": "documents",
+      "description": "well known resource inventory public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-pdf-metadata",
+      "category": "documents",
+      "description": "public pdf metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-docx-metadata",
+      "category": "documents",
+      "description": "public docx metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-xlsx-metadata",
+      "category": "documents",
+      "description": "public xlsx metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-pptx-metadata",
+      "category": "documents",
+      "description": "public pptx metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-csv-metadata",
+      "category": "documents",
+      "description": "public csv metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-ics-metadata",
+      "category": "documents",
+      "description": "public ics metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-vcard-metadata",
+      "category": "documents",
+      "description": "public vcard metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-opml-metadata",
+      "category": "documents",
+      "description": "public opml metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-epub-metadata",
+      "category": "documents",
+      "description": "public epub metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-svg-metadata",
+      "category": "documents",
+      "description": "public svg metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-image-metadata",
+      "category": "documents",
+      "description": "public image metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-font-metadata",
+      "category": "documents",
+      "description": "public font metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-archive-metadata",
+      "category": "documents",
+      "description": "public archive metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-source-map-presence",
+      "category": "documents",
+      "description": "public source map presence public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-api-spec-metadata",
+      "category": "documents",
+      "description": "public api spec metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-openapi-metadata",
+      "category": "documents",
+      "description": "public openapi metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-graphql-schema-metadata",
+      "category": "documents",
+      "description": "public graphql schema metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-protobuf-metadata",
+      "category": "documents",
+      "description": "public protobuf metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-json-schema-metadata",
+      "category": "documents",
+      "description": "public json schema metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-xml-schema-metadata",
+      "category": "documents",
+      "description": "public xml schema metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-feed-metadata",
+      "category": "documents",
+      "description": "public feed metadata public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "doc-public-document-language",
+      "category": "documents",
+      "description": "public document language public document discovery and metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-readme-metadata",
+      "category": "github",
+      "description": "Read public repository README metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-license-metadata",
+      "category": "github",
+      "description": "Read public repository license metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-languages-summary",
+      "category": "github",
+      "description": "Summarize public repository language metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-topics-summary",
+      "category": "github",
+      "description": "Read public repository topic metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-tags-summary",
+      "category": "github",
+      "description": "List public repository tags",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-branches-summary",
+      "category": "github",
+      "description": "List public repository branches",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-releases-summary",
+      "category": "github",
+      "description": "List public repository releases",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-contents-root-summary",
+      "category": "github",
+      "description": "List public repository root entries",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-community-profile-summary",
+      "category": "github",
+      "description": "Read public repository community profile metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "github-repo-workflows-summary",
+      "category": "github",
+      "description": "Read public repository workflow metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-a-records",
+      "category": "domains",
+      "description": "Query public DNS A records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-aaaa-records",
+      "category": "domains",
+      "description": "Query public DNS AAAA records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-mx-records",
+      "category": "domains",
+      "description": "Query public DNS MX records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-ns-records",
+      "category": "domains",
+      "description": "Query public DNS NS records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-txt-records",
+      "category": "domains",
+      "description": "Query public DNS TXT records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-caa-records",
+      "category": "domains",
+      "description": "Query public DNS CAA records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-cname-records",
+      "category": "domains",
+      "description": "Query public DNS CNAME records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-soa-records",
+      "category": "domains",
+      "description": "Query public DNS SOA records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-srv-records",
+      "category": "domains",
+      "description": "Query public DNS SRV records",
+      "status": "implemented"
+    },
+    {
+      "id": "dns-ptr-records",
+      "category": "domains",
+      "description": "Query public DNS PTR records",
+      "status": "implemented"
+    },
+    {
+      "id": "web-page-title-metadata",
+      "category": "web",
+      "description": "Read website page title metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "web-description-metadata",
+      "category": "web",
+      "description": "Read website description metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "web-canonical-metadata",
+      "category": "web",
+      "description": "Read website canonical URL metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "web-html-language-metadata",
+      "category": "web",
+      "description": "Read website HTML language metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "web-redirect-destination",
+      "category": "web",
+      "description": "Read final public redirect destination",
+      "status": "implemented"
+    },
+    {
+      "id": "web-http-status-metadata",
+      "category": "web",
+      "description": "Read website HTTP status metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cache-policy-metadata",
+      "category": "web",
+      "description": "Read public cache response headers",
+      "status": "implemented"
+    },
+    {
+      "id": "web-cors-policy-metadata",
+      "category": "web",
+      "description": "Read public CORS response headers",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-negotiated-protocol",
+      "category": "certificates",
+      "description": "Read negotiated TLS protocol",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-negotiated-cipher",
+      "category": "certificates",
+      "description": "Read negotiated TLS cipher metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-certificate-san",
+      "category": "certificates",
+      "description": "Read certificate subject alternative names",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-certificate-issuer",
+      "category": "certificates",
+      "description": "Read public certificate issuer metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-certificate-validity",
+      "category": "certificates",
+      "description": "Read public certificate validity dates",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-certificate-subject",
+      "category": "certificates",
+      "description": "Read public certificate subject metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "tls-certificate-days-remaining",
+      "category": "certificates",
+      "description": "Calculate public certificate days remaining",
+      "status": "implemented"
+    },
+    {
+      "id": "network-public-ip-asn",
+      "category": "network",
+      "description": "Read ASN metadata for a public IP",
+      "status": "implemented"
+    },
+    {
+      "id": "network-public-ip-reverse-dns",
+      "category": "network",
+      "description": "Read reverse DNS for a public IP",
+      "status": "implemented"
+    },
+    {
+      "id": "network-public-ip-country-code",
+      "category": "network",
+      "description": "Read country code for a public IP",
+      "status": "implemented"
+    },
+    {
+      "id": "network-public-ip-timezone",
+      "category": "network",
+      "description": "Read timezone metadata for a public IP",
+      "status": "implemented"
+    },
+    {
+      "id": "network-public-ip-prefix-metadata",
+      "category": "network",
+      "description": "Read public IP prefix metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-domain-dmarc-record",
+      "category": "cloud",
+      "description": "Read public DMARC DNS record",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-domain-spf-record",
+      "category": "cloud",
+      "description": "Read public SPF DNS record",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-domain-bimi-record",
+      "category": "cloud",
+      "description": "Read public BIMI DNS record",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-well-known-openid-metadata",
+      "category": "cloud",
+      "description": "Check public OpenID configuration metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "cloud-well-known-mta-sts-metadata",
+      "category": "cloud",
+      "description": "Check public MTA-STS metadata",
+      "status": "implemented"
+    },
+    {
+      "id": "document-robots-directives",
+      "category": "documents",
+      "description": "Extract public robots.txt directives",
+      "status": "implemented"
+    },
+    {
+      "id": "document-security-txt-fields",
+      "category": "documents",
+      "description": "Extract public security.txt fields",
+      "status": "implemented"
+    },
+    {
+      "id": "document-sitemap-url-list",
+      "category": "documents",
+      "description": "List public sitemap locations",
+      "status": "implemented"
+    },
+    {
+      "id": "document-public-sitemap-index",
+      "category": "documents",
+      "description": "Read public sitemap index locations",
+      "status": "implemented"
+    },
+    {
+      "id": "document-public-robots-metadata",
+      "category": "documents",
+      "description": "Read public robots.txt metadata",
+      "status": "implemented"
+    }
+  ]
+}

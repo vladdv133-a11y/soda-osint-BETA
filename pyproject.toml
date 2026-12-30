@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soda-osint"
+version = "1.2.7"
+description = "Privacy-respecting public-source OSINT CLI"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+soda-osint = "soda_osint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["soda_osint", "soda_osint.*"]
+
+[tool.uv]
+package = true
+
+[tool.ruff]
+line-length = 100
